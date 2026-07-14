@@ -1,0 +1,8 @@
+gpiozero
+picamera2
+Pillow
+opencv-python
+torch
+torchvision
+ultralytics
+numpy
